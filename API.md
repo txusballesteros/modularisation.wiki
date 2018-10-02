@@ -1,1 +1,0 @@
-This module has the responsibility of allow whole the network layer of the project.
