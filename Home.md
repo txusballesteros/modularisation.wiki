@@ -1,0 +1,1 @@
+Welcome to ** Billboard **, a repository who wants to show a path or a way about how you could ** modulate ** an Android project, but first of all, I would like to keep clear, that I just show my point of view, and for sure there will be many more options or approaches. So, take this code like it's a way of thinking and adapt it to your really needed.
